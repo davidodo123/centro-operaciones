@@ -111,26 +111,6 @@
  },
  {
   "fecha": "2026-11-01",
-  "proyecto": "buzon-main",
-  "entrada": 22,
-  "salida": 11112,
-  "cache_escritura": 63363,
-  "cache_lectura": 813052,
-  "respuestas": 11,
-  "total": 887549
- },
- {
-  "fecha": "2026-11-01",
-  "proyecto": "diario",
-  "entrada": 4,
-  "salida": 3366,
-  "cache_escritura": 4291,
-  "cache_lectura": 181933,
-  "respuestas": 2,
-  "total": 189594
- },
- {
-  "fecha": "2026-11-01",
   "proyecto": "StatsRun",
   "entrada": 222,
   "salida": 67432,
@@ -488,5 +468,65 @@
   "cache_lectura": 12147466,
   "respuestas": 49,
   "total": 12642639
+ },
+ {
+  "fecha": "2026-12-01",
+  "proyecto": "Horus-s-eye-main",
+  "entrada": 8,
+  "salida": 2106,
+  "cache_escritura": 13636,
+  "cache_lectura": 244669,
+  "respuestas": 4,
+  "total": 260419
+ },
+ {
+  "fecha": "2026-12-01",
+  "proyecto": "Horus-s-eye-main (1)",
+  "entrada": 4,
+  "salida": 458,
+  "cache_escritura": 27171,
+  "cache_lectura": 75085,
+  "respuestas": 2,
+  "total": 102718
+ },
+ {
+  "fecha": "2026-12-01",
+  "proyecto": "StatsRun",
+  "entrada": 576,
+  "salida": 256865,
+  "cache_escritura": 809708,
+  "cache_lectura": 97400372,
+  "respuestas": 285,
+  "total": 98467521
+ },
+ {
+  "fecha": "2026-12-02",
+  "proyecto": "david",
+  "entrada": 32,
+  "salida": 10104,
+  "cache_escritura": 66372,
+  "cache_lectura": 878329,
+  "respuestas": 16,
+  "total": 954837
+ },
+ {
+  "fecha": "2026-12-02",
+  "proyecto": "STATS",
+  "entrada": 8,
+  "salida": 886,
+  "cache_escritura": 28391,
+  "cache_lectura": 179420,
+  "respuestas": 4,
+  "total": 208705
+ },
+ {
+  "fecha": "2026-12-02",
+  "proyecto": "web",
+  "entrada": 8,
+  "salida": 1988,
+  "cache_escritura": 11909,
+  "cache_lectura": 228039,
+  "respuestas": 4,
+  "total": 241944
  }
 ]

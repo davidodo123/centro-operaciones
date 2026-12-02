@@ -86,8 +86,8 @@
  {
   "proyecto": "StatsRun",
   "fase": "Pruebas con 1.000 usuarios (lo pidió David 2026-10-31)",
-  "hechas": 37,
-  "total": 38,
+  "hechas": 38,
+  "total": 39,
   "pct": 97
  },
  {
@@ -107,9 +107,9 @@
  {
   "proyecto": "StatsRun",
   "fase": "Infraestructura (escalar la app)",
-  "hechas": 3,
-  "total": 8,
-  "pct": 38
+  "hechas": 6,
+  "total": 12,
+  "pct": 50
  },
  {
   "proyecto": "StatsRun",
@@ -158,6 +158,20 @@
   "fase": "Fase 10 · Ideas de Strava (lo pidió David 2026-11-03)",
   "hechas": 6,
   "total": 12,
+  "pct": 50
+ },
+ {
+  "proyecto": "StatsRun",
+  "fase": "Fase 11 · Wrapped del mes y del año (lo pidió David 2026-12-01)",
+  "hechas": 4.5,
+  "total": 5,
+  "pct": 90
+ },
+ {
+  "proyecto": "StatsRun",
+  "fase": "Fase 12 · Arreglos que vio David (2026-12-01)",
+  "hechas": 2.5,
+  "total": 5,
   "pct": 50
  },
  {
