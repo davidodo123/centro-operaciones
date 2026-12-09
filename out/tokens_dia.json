@@ -51,16 +51,6 @@
  },
  {
   "fecha": "2026-10-27",
-  "proyecto": "Eat-em",
-  "entrada": 224,
-  "salida": 55776,
-  "cache_escritura": 265428,
-  "cache_lectura": 13142255,
-  "respuestas": 112,
-  "total": 13463683
- },
- {
-  "fecha": "2026-10-27",
   "proyecto": "StatsRun",
   "entrada": 382,
   "salida": 198163,
@@ -141,26 +131,6 @@
  },
  {
   "fecha": "2026-11-05",
-  "proyecto": "buzon",
-  "entrada": 110,
-  "salida": 110563,
-  "cache_escritura": 240175,
-  "cache_lectura": 9464992,
-  "respuestas": 54,
-  "total": 9815840
- },
- {
-  "fecha": "2026-11-05",
-  "proyecto": "Eat-em",
-  "entrada": 166,
-  "salida": 122112,
-  "cache_escritura": 396035,
-  "cache_lectura": 27266231,
-  "respuestas": 83,
-  "total": 27784544
- },
- {
-  "fecha": "2026-11-05",
   "proyecto": "StatsRun",
   "entrada": 166,
   "salida": 117827,
@@ -171,16 +141,6 @@
  },
  {
   "fecha": "2026-11-06",
-  "proyecto": "david",
-  "entrada": 22,
-  "salida": 36838,
-  "cache_escritura": 69509,
-  "cache_lectura": 539184,
-  "respuestas": 10,
-  "total": 645553
- },
- {
-  "fecha": "2026-11-06",
   "proyecto": "StatsRun",
   "entrada": 34,
   "salida": 28123,
@@ -188,36 +148,6 @@
   "cache_lectura": 5442491,
   "respuestas": 17,
   "total": 5525918
- },
- {
-  "fecha": "2026-11-06",
-  "proyecto": "xmb-launcher",
-  "entrada": 26,
-  "salida": 8504,
-  "cache_escritura": 37515,
-  "cache_lectura": 1133694,
-  "respuestas": 13,
-  "total": 1179739
- },
- {
-  "fecha": "2026-11-08",
-  "proyecto": "david",
-  "entrada": 24,
-  "salida": 11236,
-  "cache_escritura": 35469,
-  "cache_lectura": 693471,
-  "respuestas": 12,
-  "total": 740200
- },
- {
-  "fecha": "2026-11-08",
-  "proyecto": "System32",
-  "entrada": 74,
-  "salida": 106214,
-  "cache_escritura": 182395,
-  "cache_lectura": 3163213,
-  "respuestas": 37,
-  "total": 3451896
  },
  {
   "fecha": "2026-11-11",

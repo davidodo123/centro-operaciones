@@ -40,6 +40,16 @@
   "proyectos": []
  },
  {
+  "id": "agentic-os-agentic-os",
+  "nombre": "agentic-os",
+  "agente": "@kernel",
+  "para": "Arquitectura del sistema de agentes",
+  "origen": "affaan-m/everything-claude-code",
+  "fuentes": "plugin",
+  "activa": true,
+  "proyectos": []
+ },
+ {
   "id": "agentic-os",
   "nombre": "agentic-os",
   "agente": "@kernel",
@@ -90,12 +100,32 @@
   "proyectos": []
  },
  {
+  "id": "antislop-antislop",
+  "nombre": "antislop",
+  "agente": "@diseño",
+  "para": "Filtro anti-slop base",
+  "origen": "plugin",
+  "fuentes": "plugin",
+  "activa": true,
+  "proyectos": []
+ },
+ {
   "id": "antislop",
   "nombre": "antislop",
   "agente": "@diseño",
   "para": "Filtro anti-slop base",
   "origen": "claude.ai",
   "fuentes": "claude.ai",
+  "activa": true,
+  "proyectos": []
+ },
+ {
+  "id": "antislop-copywriting-antislop-copywriting",
+  "nombre": "antislop-copywriting",
+  "agente": "@diseño",
+  "para": "Textos sin tono de IA",
+  "origen": "plugin",
+  "fuentes": "plugin",
   "activa": true,
   "proyectos": []
  },
@@ -110,6 +140,16 @@
   "proyectos": []
  },
  {
+  "id": "antislop-human-antislop-human",
+  "nombre": "antislop-human",
+  "agente": "@diseño",
+  "para": "Accesibilidad y contraste",
+  "origen": "plugin",
+  "fuentes": "plugin",
+  "activa": true,
+  "proyectos": []
+ },
+ {
   "id": "antislop-human",
   "nombre": "antislop-human",
   "agente": "@diseño",
@@ -120,12 +160,32 @@
   "proyectos": []
  },
  {
+  "id": "antislop-layoutmobile-antislop-layoutmobile",
+  "nombre": "antislop-layoutmobile",
+  "agente": "@diseño",
+  "para": "Layouts que funcionan en móvil",
+  "origen": "plugin",
+  "fuentes": "plugin",
+  "activa": true,
+  "proyectos": []
+ },
+ {
   "id": "antislop-layoutmobile",
   "nombre": "antislop-layoutmobile",
   "agente": "@diseño",
   "para": "Layouts que funcionan en móvil",
   "origen": "claude.ai",
   "fuentes": "claude.ai",
+  "activa": true,
+  "proyectos": []
+ },
+ {
+  "id": "antislop-ui-antislop-ui",
+  "nombre": "antislop-ui",
+  "agente": "@diseño",
+  "para": "Interfaz sin aspecto genérico",
+  "origen": "plugin",
+  "fuentes": "plugin",
   "activa": true,
   "proyectos": []
  },
@@ -165,6 +225,16 @@
   "agente": "",
   "para": "Attack surface analysis: a long audit in three stages (default attack surface reduction, e",
   "origen": "plugin",
+  "fuentes": "plugin",
+  "activa": true,
+  "proyectos": []
+ },
+ {
+  "id": "awesome-design-md-awesome-design-md",
+  "nombre": "awesome-design-md",
+  "agente": "@diseño",
+  "para": "Diseñar con el estilo de una marca conocida",
+  "origen": "VoltAgent/awesome-design-md",
   "fuentes": "plugin",
   "activa": true,
   "proyectos": []
@@ -450,6 +520,16 @@
   "proyectos": []
  },
  {
+  "id": "centro-operaciones-centro-operaciones",
+  "nombre": "centro-operaciones",
+  "agente": "@kernel",
+  "para": "Kernel del Centro de Operaciones",
+  "origen": "plugin",
+  "fuentes": "plugin",
+  "activa": true,
+  "proyectos": []
+ },
+ {
   "id": "centro-operaciones",
   "nombre": "centro-operaciones",
   "agente": "@kernel",
@@ -700,6 +780,16 @@
   "proyectos": []
  },
  {
+  "id": "find-skills-find-skills",
+  "nombre": "find-skills",
+  "agente": "@research",
+  "para": "Buscar e instalar skills de skills.sh",
+  "origen": "vercel-labs/skills",
+  "fuentes": "plugin",
+  "activa": true,
+  "proyectos": []
+ },
+ {
   "id": "find-skills",
   "nombre": "find-skills",
   "agente": "@research",
@@ -790,6 +880,18 @@
   "proyectos": []
  },
  {
+  "id": "hyperframes-hyperframes",
+  "nombre": "hyperframes",
+  "agente": "@vídeo",
+  "para": "Vídeos de lanzamiento de webs y apps",
+  "origen": "plugin",
+  "fuentes": "plugin",
+  "activa": true,
+  "proyectos": [
+   "StatsRun"
+  ]
+ },
+ {
   "id": "hyperframes",
   "nombre": "hyperframes",
   "agente": "@vídeo",
@@ -800,6 +902,16 @@
   "proyectos": [
    "StatsRun"
   ]
+ },
+ {
+  "id": "hyperframes-cli-hyperframes-cli",
+  "nombre": "hyperframes-cli",
+  "agente": "@vídeo",
+  "para": "Comandos de HyperFrames",
+  "origen": "plugin",
+  "fuentes": "plugin",
+  "activa": true,
+  "proyectos": []
  },
  {
   "id": "hyperframes-cli",
@@ -908,6 +1020,16 @@
   "para": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a ",
   "origen": "local",
   "fuentes": "local",
+  "activa": true,
+  "proyectos": []
+ },
+ {
+  "id": "montaje-video-montaje-video",
+  "nombre": "montaje-video",
+  "agente": "@vídeo",
+  "para": "Cortar, unir y grabar vídeo",
+  "origen": "plugin",
+  "fuentes": "plugin",
   "activa": true,
   "proyectos": []
  },
@@ -1122,6 +1244,16 @@
   "proyectos": []
  },
  {
+  "id": "react-native-skills-react-native-skills",
+  "nombre": "react-native-skills",
+  "agente": "@dev",
+  "para": "Buenas prácticas en apps móviles con Expo",
+  "origen": "vercel-labs/agent-skills",
+  "fuentes": "plugin",
+  "activa": true,
+  "proyectos": []
+ },
+ {
   "id": "react-native-skills",
   "nombre": "react-native-skills",
   "agente": "@dev",
@@ -1142,12 +1274,32 @@
   "proyectos": []
  },
  {
+  "id": "redesign-existing-projects-redesign-existing-projects",
+  "nombre": "redesign-existing-projects",
+  "agente": "@diseño",
+  "para": "Mejorar webs y apps que ya existen",
+  "origen": "leonxlnx/taste-skill",
+  "fuentes": "plugin",
+  "activa": true,
+  "proyectos": []
+ },
+ {
   "id": "redesign-existing-projects",
   "nombre": "redesign-existing-projects",
   "agente": "@diseño",
   "para": "Mejorar webs y apps que ya existen",
   "origen": "leonxlnx/taste-skill",
   "fuentes": "claude.ai",
+  "activa": true,
+  "proyectos": []
+ },
+ {
+  "id": "remotion-video-remotion-video",
+  "nombre": "remotion-video",
+  "agente": "@vídeo",
+  "para": "Vídeos animados con React",
+  "origen": "plugin",
+  "fuentes": "plugin",
   "activa": true,
   "proyectos": []
  },
@@ -1292,6 +1444,16 @@
   "proyectos": []
  },
  {
+  "id": "taste-skill-taste-skill",
+  "nombre": "taste-skill",
+  "agente": "@diseño",
+  "para": "Dirección de arte para landings y webs públicas",
+  "origen": "leonxlnx/taste-skill",
+  "fuentes": "plugin",
+  "activa": true,
+  "proyectos": []
+ },
+ {
   "id": "taste-skill",
   "nombre": "taste-skill",
   "agente": "@diseño",
@@ -1302,12 +1464,32 @@
   "proyectos": []
  },
  {
+  "id": "thermo-nuclear-code-quality-review-thermo-nuclear-code-quality-review",
+  "nombre": "thermo-nuclear-code-quality-review",
+  "agente": "@dev",
+  "para": "Revisar calidad de código de una rama",
+  "origen": "plugin",
+  "fuentes": "plugin",
+  "activa": true,
+  "proyectos": []
+ },
+ {
   "id": "thermo-nuclear-code-quality-review",
   "nombre": "thermo-nuclear-code-quality-review",
   "agente": "@dev",
   "para": "Revisar calidad de código de una rama",
   "origen": "claude.ai",
   "fuentes": "claude.ai",
+  "activa": true,
+  "proyectos": []
+ },
+ {
+  "id": "thermo-nuclear-review-thermo-nuclear-review",
+  "nombre": "thermo-nuclear-review",
+  "agente": "@dev",
+  "para": "Buscar bugs y fallos de seguridad antes de mergear",
+  "origen": "plugin",
+  "fuentes": "plugin",
   "activa": true,
   "proyectos": []
  },
@@ -1342,12 +1524,32 @@
   "proyectos": []
  },
  {
+  "id": "ui-ux-pro-max-ui-ux-pro-max",
+  "nombre": "ui-ux-pro-max",
+  "agente": "@diseño",
+  "para": "Sistema de diseño de apps web y móvil",
+  "origen": "plugin",
+  "fuentes": "plugin",
+  "activa": true,
+  "proyectos": []
+ },
+ {
   "id": "ui-ux-pro-max",
   "nombre": "ui-ux-pro-max",
   "agente": "@diseño",
   "para": "Sistema de diseño de apps web y móvil",
   "origen": "claude.ai",
   "fuentes": "claude.ai",
+  "activa": true,
+  "proyectos": []
+ },
+ {
+  "id": "video-audio-pro-video-audio-pro",
+  "nombre": "video-audio-pro",
+  "agente": "@vídeo",
+  "para": "Sonido, subtítulos y color",
+  "origen": "plugin",
+  "fuentes": "plugin",
   "activa": true,
   "proyectos": []
  },
@@ -1362,6 +1564,16 @@
   "proyectos": []
  },
  {
+  "id": "video-reader-video-reader",
+  "nombre": "video-reader",
+  "agente": "@research",
+  "para": "Resumir o transcribir vídeos",
+  "origen": "plugin",
+  "fuentes": "plugin",
+  "activa": true,
+  "proyectos": []
+ },
+ {
   "id": "video-reader",
   "nombre": "video-reader",
   "agente": "@research",
@@ -1372,12 +1584,32 @@
   "proyectos": []
  },
  {
+  "id": "web-design-engineer-web-design-engineer",
+  "nombre": "web-design-engineer",
+  "agente": "@diseño",
+  "para": "Páginas y prototipos en HTML/CSS/JS",
+  "origen": "plugin",
+  "fuentes": "plugin",
+  "activa": true,
+  "proyectos": []
+ },
+ {
   "id": "web-design-engineer",
   "nombre": "web-design-engineer",
   "agente": "@diseño",
   "para": "Páginas y prototipos en HTML/CSS/JS",
   "origen": "claude.ai",
   "fuentes": "claude.ai",
+  "activa": true,
+  "proyectos": []
+ },
+ {
+  "id": "web-design-guidelines-web-design-guidelines",
+  "nombre": "web-design-guidelines",
+  "agente": "@diseño",
+  "para": "Auditar interfaz y accesibilidad",
+  "origen": "vercel-labs/agent-skills",
+  "fuentes": "plugin",
   "activa": true,
   "proyectos": []
  },
