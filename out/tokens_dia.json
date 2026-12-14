@@ -408,5 +408,15 @@
   "cache_lectura": 228039,
   "respuestas": 4,
   "total": 241944
+ },
+ {
+  "fecha": "2026-12-14",
+  "proyecto": "david",
+  "entrada": 4,
+  "salida": 656,
+  "cache_escritura": 23281,
+  "cache_lectura": 77425,
+  "respuestas": 3,
+  "total": 101366
  }
 ]

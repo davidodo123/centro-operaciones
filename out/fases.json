@@ -322,6 +322,13 @@
   "pct": 89
  },
  {
+  "proyecto": "Mi web personal",
+  "fase": "Fase 3 · Revisión de diciembre",
+  "hechas": 12,
+  "total": 12,
+  "pct": 100
+ },
+ {
   "proyecto": "Precios-ML",
   "fase": "Fase 1 · Necesario",
   "hechas": 7,
