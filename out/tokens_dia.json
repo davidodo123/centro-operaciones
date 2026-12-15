@@ -161,26 +161,6 @@
  },
  {
   "fecha": "2026-11-12",
-  "proyecto": ".obsidian",
-  "entrada": 4,
-  "salida": 4590,
-  "cache_escritura": 6883,
-  "cache_lectura": 301852,
-  "respuestas": 2,
-  "total": 313329
- },
- {
-  "fecha": "2026-11-12",
-  "proyecto": "node_modules",
-  "entrada": 6,
-  "salida": 4676,
-  "cache_escritura": 7672,
-  "cache_lectura": 202301,
-  "respuestas": 3,
-  "total": 214655
- },
- {
-  "fecha": "2026-11-12",
   "proyecto": "StatsRun",
   "entrada": 92,
   "salida": 48142,
@@ -188,36 +168,6 @@
   "cache_lectura": 22027859,
   "respuestas": 46,
   "total": 23063946
- },
- {
-  "fecha": "2026-11-12",
-  "proyecto": "TimesUp",
-  "entrada": 156,
-  "salida": 121971,
-  "cache_escritura": 356727,
-  "cache_lectura": 12092193,
-  "respuestas": 77,
-  "total": 12571047
- },
- {
-  "fecha": "2026-11-12",
-  "proyecto": "typescript",
-  "entrada": 2,
-  "salida": 219,
-  "cache_escritura": 668,
-  "cache_lectura": 64001,
-  "respuestas": 1,
-  "total": 64890
- },
- {
-  "fecha": "2026-11-12",
-  "proyecto": "v3",
-  "entrada": 4,
-  "salida": 778,
-  "cache_escritura": 5666,
-  "cache_lectura": 132464,
-  "respuestas": 2,
-  "total": 138912
  },
  {
   "fecha": "2026-11-17",
@@ -412,11 +362,21 @@
  {
   "fecha": "2026-12-14",
   "proyecto": "david",
+  "entrada": 40,
+  "salida": 26139,
+  "cache_escritura": 55620,
+  "cache_lectura": 1283670,
+  "respuestas": 21,
+  "total": 1365469
+ },
+ {
+  "fecha": "2026-12-15",
+  "proyecto": "david",
   "entrada": 4,
-  "salida": 656,
-  "cache_escritura": 23281,
-  "cache_lectura": 77425,
-  "respuestas": 3,
-  "total": 101366
+  "salida": 523,
+  "cache_escritura": 60411,
+  "cache_lectura": 110677,
+  "respuestas": 2,
+  "total": 171615
  }
 ]
