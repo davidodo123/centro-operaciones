@@ -1,175 +1,5 @@
 [
  {
-  "fecha": "2026-10-23",
-  "proyecto": "StatsRun",
-  "entrada": 788,
-  "salida": 318630,
-  "cache_escritura": 1129445,
-  "cache_lectura": 153937189,
-  "respuestas": 394,
-  "total": 155386052
- },
- {
-  "fecha": "2026-10-24",
-  "proyecto": "StatsRun",
-  "entrada": 490,
-  "salida": 189416,
-  "cache_escritura": 1491617,
-  "cache_lectura": 90742681,
-  "respuestas": 245,
-  "total": 92424204
- },
- {
-  "fecha": "2026-10-25",
-  "proyecto": "StatsRun",
-  "entrada": 458,
-  "salida": 172928,
-  "cache_escritura": 1383522,
-  "cache_lectura": 128291624,
-  "respuestas": 229,
-  "total": 129848532
- },
- {
-  "fecha": "2026-10-26",
-  "proyecto": "Portfolio-main",
-  "entrada": 24,
-  "salida": 4459,
-  "cache_escritura": 49862,
-  "cache_lectura": 2643085,
-  "respuestas": 12,
-  "total": 2697430
- },
- {
-  "fecha": "2026-10-26",
-  "proyecto": "StatsRun",
-  "entrada": 566,
-  "salida": 304432,
-  "cache_escritura": 1427187,
-  "cache_lectura": 88848162,
-  "respuestas": 283,
-  "total": 90580347
- },
- {
-  "fecha": "2026-10-27",
-  "proyecto": "StatsRun",
-  "entrada": 382,
-  "salida": 198163,
-  "cache_escritura": 972296,
-  "cache_lectura": 87243448,
-  "respuestas": 185,
-  "total": 88414289
- },
- {
-  "fecha": "2026-10-28",
-  "proyecto": "StatsRun",
-  "entrada": 222,
-  "salida": 164099,
-  "cache_escritura": 1603649,
-  "cache_lectura": 83033394,
-  "respuestas": 105,
-  "total": 84801364
- },
- {
-  "fecha": "2026-10-29",
-  "proyecto": "StatsRun",
-  "entrada": 194,
-  "salida": 47353,
-  "cache_escritura": 1184500,
-  "cache_lectura": 18736816,
-  "respuestas": 96,
-  "total": 19968863
- },
- {
-  "fecha": "2026-10-30",
-  "proyecto": "StatsRun",
-  "entrada": 256,
-  "salida": 81585,
-  "cache_escritura": 340277,
-  "cache_lectura": 32700998,
-  "respuestas": 125,
-  "total": 33123116
- },
- {
-  "fecha": "2026-10-31",
-  "proyecto": "StatsRun",
-  "entrada": 570,
-  "salida": 250457,
-  "cache_escritura": 797720,
-  "cache_lectura": 175686198,
-  "respuestas": 285,
-  "total": 176734945
- },
- {
-  "fecha": "2026-11-01",
-  "proyecto": "StatsRun",
-  "entrada": 222,
-  "salida": 67432,
-  "cache_escritura": 980865,
-  "cache_lectura": 22753278,
-  "respuestas": 110,
-  "total": 23801797
- },
- {
-  "fecha": "2026-11-03",
-  "proyecto": "StatsRun",
-  "entrada": 566,
-  "salida": 234836,
-  "cache_escritura": 836718,
-  "cache_lectura": 115744395,
-  "respuestas": 280,
-  "total": 116816515
- },
- {
-  "fecha": "2026-11-04",
-  "proyecto": "StatsRun",
-  "entrada": 294,
-  "salida": 164234,
-  "cache_escritura": 867757,
-  "cache_lectura": 109729922,
-  "respuestas": 147,
-  "total": 110762207
- },
- {
-  "fecha": "2026-11-05",
-  "proyecto": "StatsRun",
-  "entrada": 166,
-  "salida": 117827,
-  "cache_escritura": 1159998,
-  "cache_lectura": 17646579,
-  "respuestas": 80,
-  "total": 18924570
- },
- {
-  "fecha": "2026-11-06",
-  "proyecto": "StatsRun",
-  "entrada": 34,
-  "salida": 28123,
-  "cache_escritura": 55270,
-  "cache_lectura": 5442491,
-  "respuestas": 17,
-  "total": 5525918
- },
- {
-  "fecha": "2026-11-11",
-  "proyecto": "StatsRun",
-  "entrada": 104,
-  "salida": 63963,
-  "cache_escritura": 435091,
-  "cache_lectura": 21136361,
-  "respuestas": 52,
-  "total": 21635519
- },
- {
-  "fecha": "2026-11-12",
-  "proyecto": "StatsRun",
-  "entrada": 92,
-  "salida": 48142,
-  "cache_escritura": 987853,
-  "cache_lectura": 22027859,
-  "respuestas": 46,
-  "total": 23063946
- },
- {
   "fecha": "2026-11-17",
   "proyecto": "StatsRun",
   "entrada": 210,
@@ -378,5 +208,15 @@
   "cache_lectura": 110677,
   "respuestas": 2,
   "total": 171615
+ },
+ {
+  "fecha": "2026-12-18",
+  "proyecto": "StatsRun",
+  "entrada": 136,
+  "salida": 41155,
+  "cache_escritura": 350837,
+  "cache_lectura": 22692617,
+  "respuestas": 68,
+  "total": 23084745
  }
 ]
