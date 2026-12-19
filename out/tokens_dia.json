@@ -218,5 +218,35 @@
   "cache_lectura": 22692617,
   "respuestas": 68,
   "total": 23084745
+ },
+ {
+  "fecha": "2026-12-19",
+  "proyecto": "david",
+  "entrada": 58,
+  "salida": 12781,
+  "cache_escritura": 98039,
+  "cache_lectura": 2608948,
+  "respuestas": 28,
+  "total": 2719826
+ },
+ {
+  "fecha": "2026-12-19",
+  "proyecto": "entrega",
+  "entrada": 26,
+  "salida": 19225,
+  "cache_escritura": 31947,
+  "cache_lectura": 3461421,
+  "respuestas": 13,
+  "total": 3512619
+ },
+ {
+  "fecha": "2026-12-19",
+  "proyecto": "scratchpad",
+  "entrada": 230,
+  "salida": 64761,
+  "cache_escritura": 125530,
+  "cache_lectura": 20032339,
+  "respuestas": 107,
+  "total": 20222860
  }
 ]
